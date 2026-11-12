@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopoScan — Network Topology Mapper</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Context Menu -->
+    <div id="context-menu" class="context-menu hidden">
+        <div class="context-menu-item" data-action="rescan"><i class="fas fa-sync-alt"></i> Rescan Device</div>
+        <div class="context-menu-item" data-action="copy-ip"><i class="fas fa-copy"></i> Copy IP Address</div>
+        <div class="context-menu-item" data-action="view-ports"><i class="fas fa-plug"></i> View Open Ports</div>
+    </div>
+
+    <!-- App Layout -->
+    <div class="app-layout">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <i class="fas fa-project-diagram logo-icon"></i>
+                <h1>Topo<span class="accent">Scan</span></h1>
+            </div>
+            <div class="header-controls">
+                <button id="btn-zoom-in" class="btn btn-icon" title="Zoom In">
+                    <i class="fas fa-search-plus"></i>
+                </button>
+                <button id="btn-zoom-out" class="btn btn-icon" title="Zoom Out">
+                    <i class="fas fa-search-minus"></i>
+                </button>
+                <button id="btn-layout" class="btn btn-icon" title="Toggle Layout (Hierarchy / Radial Tree)">
+                    <i class="fas fa-sitemap"></i> <span style="font-size:12px;margin-left:4px;">Hierarchy</span>
+                </button>
+                <button id="btn-fit" class="btn btn-icon" title="Reset / Fit View">
+                    <i class="fas fa-expand"></i>
+                </button>
+                <button id="btn-export" class="btn btn-icon" title="Export as PNG">
+                    <i class="fas fa-download"></i>
+                </button>
+                <button id="btn-clear" class="btn btn-icon" title="Clear Topology">
+                    <i class="fas fa-trash-alt"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Left Sidebar -->
+        <aside class="sidebar sidebar-left">
+            <div class="sidebar-section scan-controls">
+                <h3 class="sidebar-title"><i class="fas fa-radar"></i> Scan Controls</h3>
+
+                <label class="field-label" for="interface-select">Network Interface</label>
+                <select id="interface-select" class="field-input">
+                    <option value="">Loading interfaces...</option>
+                </select>
+
+                <label class="field-label" for="subnet-input">Subnet</label>
+                <input type="text" id="subnet-input" class="field-input" placeholder="e.g. 192.168.1.0/24" />
+
+                <button id="btn-scan" class="btn btn-primary btn-scan">
+                    <span class="btn-label"><i class="fas fa-play"></i> Start Scan</span>
+                    <span class="btn-loading hidden">
+                        <span class="spinner"></span> Scanning...
+                    </span>
+                </button>
+            </div>
+
+            <div class="sidebar-section device-list-section">
+                <h3 class="sidebar-title">
+                    <i class="fas fa-network-wired"></i> Devices
+                    <span id="device-count" class="badge">0</span>
+                </h3>
+                <div id="device-list" class="device-list">
+                    <div class="empty-state">
+                        <i class="fas fa-satellite-dish"></i>
+                        <p>No devices discovered yet.<br>Run a scan to begin.</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Canvas -->
+        <main class="main-canvas">
+            <div id="topology-canvas" class="topology-canvas"></div>
+            <div id="canvas-overlay" class="canvas-overlay">
+                <i class="fas fa-project-diagram"></i>
+                <p>Run a scan to visualize your network topology</p>
+            </div>
+        </main>
+
+        <!-- Right Sidebar (Device Details) -->
+        <aside id="detail-sidebar" class="sidebar sidebar-right closed">
+            <div class="detail-header">
+                <h3 class="sidebar-title"><i class="fas fa-info-circle"></i> Device Details</h3>
+                <button id="btn-close-detail" class="btn btn-icon btn-close-detail">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="device-details" class="device-details">
+                <div class="detail-icon-wrapper">
+                    <i id="detail-icon" class="fas fa-desktop detail-device-icon"></i>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">IP Address</span>
+                    <span id="detail-ip" class="detail-value">—</span>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">MAC Address</span>
+                    <span id="detail-mac" class="detail-value">—</span>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">Hostname</span>
+                    <span id="detail-hostname" class="detail-value">—</span>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">Vendor</span>
+                    <span id="detail-vendor" class="detail-value">—</span>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">Operating System</span>
+                    <span id="detail-os" class="detail-value">—</span>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">Device Type</span>
+                    <span id="detail-type" class="detail-value">—</span>
+                </div>
+                <div class="detail-field">
+                    <span class="detail-label">Open Ports</span>
+                    <div id="detail-ports" class="detail-ports">—</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Status Bar -->
+        <footer class="status-bar">
+            <div class="status-left">
+                <span id="status-indicator" class="status-indicator idle"></span>
+                <span id="status-text">Ready</span>
+            </div>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar" style="width: 0%"></div>
+            </div>
+            <div class="status-right">
+                <span id="status-stats"></span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/js/topology.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>

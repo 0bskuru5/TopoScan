@@ -1,0 +1,743 @@
+{
+  "total_analyzed": 50,
+  "devices": [
+    {
+      "ip": "10.161.72.22",
+      "mac": "c4:65:16:11:75:f2",
+      "hostname": "DESKTOP-JDJ71FO",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.20",
+      "mac": "50:c7:bf:49:95:d5",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.64",
+      "mac": "64:00:6a:13:11:95",
+      "hostname": "BDUPLYDHR030",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.39",
+      "mac": "64:00:6a:09:61:51",
+      "hostname": "BDUPLYDHR006",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "http"
+        },
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        },
+        {
+          "port": 3389,
+          "service": "rdp"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)",
+        "RDP exposed (ensure NLA enabled to prevent BlueKeep)"
+      ]
+    },
+    {
+      "ip": "10.161.73.24",
+      "mac": "78:e3:b5:8f:41:a1",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.87",
+      "mac": "c4:65:16:11:73:77",
+      "hostname": "BDUPLYDHR033",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.74",
+      "mac": "6c:62:6d:39:88:37",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.35",
+      "mac": "6c:0b:5e:e6:ea:b5",
+      "hostname": "NPIE6EAB5",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "http"
+        },
+        {
+          "port": 443,
+          "service": "https"
+        },
+        {
+          "port": 515,
+          "service": "printer"
+        },
+        {
+          "port": 631,
+          "service": "ipp"
+        },
+        {
+          "port": 9100,
+          "service": "jetdirect"
+        }
+      ],
+      "os": "Embedded Printer OS",
+      "device_type": "printer",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.33",
+      "mac": "c4:65:16:11:71:64",
+      "hostname": "DESKTOP-NOVMUJ1",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.45",
+      "mac": "64:00:6a:06:cc:0c",
+      "hostname": "BDUPLYDPR006",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        },
+        {
+          "port": 3389,
+          "service": "rdp"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)",
+        "RDP exposed (ensure NLA enabled to prevent BlueKeep)"
+      ]
+    },
+    {
+      "ip": "10.161.72.52",
+      "mac": "c4:65:16:19:d5:c5",
+      "hostname": "DESKTOP-32FTCH7",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.50",
+      "mac": "6c:0b:5e:0d:8a:a5",
+      "hostname": "NPI0D8AA5",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "http"
+        },
+        {
+          "port": 443,
+          "service": "https"
+        },
+        {
+          "port": 515,
+          "service": "printer"
+        },
+        {
+          "port": 631,
+          "service": "ipp"
+        },
+        {
+          "port": 9100,
+          "service": "jetdirect"
+        }
+      ],
+      "os": "Embedded Printer OS",
+      "device_type": "printer",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.48",
+      "mac": "20:88:10:a5:38:19",
+      "hostname": "\u0088\u0010\u00a58\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.8",
+      "mac": "00:00:5e:00:01:01",
+      "hostname": "_gateway",
+      "open_ports": [
+        {
+          "port": 22,
+          "service": "ssh"
+        }
+      ],
+      "os": "Linux / Unix",
+      "device_type": "workstation",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.17",
+      "mac": "bc:0f:f3:33:d5:84",
+      "hostname": "NPI33D584",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "http"
+        },
+        {
+          "port": 443,
+          "service": "https"
+        },
+        {
+          "port": 515,
+          "service": "printer"
+        },
+        {
+          "port": 631,
+          "service": "ipp"
+        },
+        {
+          "port": 9100,
+          "service": "jetdirect"
+        }
+      ],
+      "os": "Embedded Printer OS",
+      "device_type": "printer",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.73.29",
+      "mac": "78:e3:b5:8f:24:5e",
+      "hostname": "DESKTOP-A99DTG6",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.65",
+      "mac": "f4:8e:38:b5:22:9d",
+      "hostname": "DESKTOP-CNECCKN",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.36",
+      "mac": "f4:8e:38:b5:6f:44",
+      "hostname": "DESKTOP-UQTIE3E",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.79",
+      "mac": "bc:0f:f3:33:f5:37",
+      "hostname": "NPI33F537",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "http"
+        },
+        {
+          "port": 443,
+          "service": "https"
+        },
+        {
+          "port": 515,
+          "service": "printer"
+        },
+        {
+          "port": 631,
+          "service": "ipp"
+        },
+        {
+          "port": 9100,
+          "service": "jetdirect"
+        }
+      ],
+      "os": "Embedded Printer OS",
+      "device_type": "printer",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.34",
+      "mac": "d0:46:0c:85:65:b0",
+      "hostname": "\u00d0F\f\u0085e\u00b0\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.215",
+      "mac": "5c:f9:dd:6d:64:0c",
+      "hostname": "DESKTOP-L2AMK63",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.73.7",
+      "mac": "64:00:6a:8b:cf:d6",
+      "hostname": "BDUPLYDHR031",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)"
+      ]
+    },
+    {
+      "ip": "10.161.72.25",
+      "mac": "c4:65:16:19:de:53",
+      "hostname": "BDUPLYDPR013",
+      "open_ports": [
+        {
+          "port": 135,
+          "service": "msrpc"
+        },
+        {
+          "port": 139,
+          "service": "netbios-ssn"
+        },
+        {
+          "port": 445,
+          "service": "microsoft-ds"
+        },
+        {
+          "port": 3389,
+          "service": "rdp"
+        }
+      ],
+      "os": "Windows",
+      "device_type": "workstation",
+      "security_risks": [
+        "SMB exposed (check for SMBv1 / Null Session / MS17-010 / Relay risks)",
+        "RDP exposed (ensure NLA enabled to prevent BlueKeep)"
+      ]
+    },
+    {
+      "ip": "10.161.72.32",
+      "mac": "c4:65:16:19:d2:9f",
+      "hostname": "DESKTOP-RSPFU2F",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.80",
+      "mac": "48:4d:7e:a9:71:64",
+      "hostname": "DESKTOP-IP59S4J",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.94",
+      "mac": "f0:92:1c:ed:15:a5",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "10.161.72.92",
+      "mac": "a0:48:1c:aa:fb:89",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::6369:6d09:b4ac:62f2",
+      "mac": "64:00:6a:09:61:51",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::166e:67c6:ebb:1cc3",
+      "mac": "64:00:6a:8b:cf:d6",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::9c00:355c:297b:ba51",
+      "mac": "c4:65:16:19:d5:c5",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::26e:6fbe:19f3:f0fc",
+      "mac": "c4:65:16:11:73:77",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::e5a7:7da5:1c60:326f",
+      "mac": "78:e3:b5:8f:41:a1",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::be0f:f3ff:fe33:f537",
+      "mac": "bc:0f:f3:33:f5:37",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::917e:f41f:aa9f:a035",
+      "mac": "5c:f9:dd:6d:64:0c",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::545f:7577:1eba:f137",
+      "mac": "f4:8e:38:b5:22:9d",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::c80f:f0d8:5a4a:c0ae",
+      "mac": "48:4d:7e:a9:71:64",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::9015:cd6c:9143:a658",
+      "mac": "d0:46:0c:85:65:b0",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::429:282:f36a:f6cb",
+      "mac": "a0:48:1c:aa:fb:89",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::2d06:f5cc:8372:7a51",
+      "mac": "c4:65:16:19:de:53",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::6e0b:5eff:fe0d:8aa5",
+      "mac": "6c:0b:5e:0d:8a:a5",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::17f2:3daa:271b:7097",
+      "mac": "64:00:6a:06:cc:0c",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::c5e2:3ae:e47e:acea",
+      "mac": "f4:8e:38:b5:6f:44",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::e98e:cc77:2323:8cf4",
+      "mac": "f0:92:1c:ed:15:a5",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::c0a:347f:93a5:eaec",
+      "mac": "20:88:10:a5:38:19",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::be0f:f3ff:fe33:d584",
+      "mac": "bc:0f:f3:33:d5:84",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::e8be:47df:1778:3d8d",
+      "mac": "6c:62:6d:39:88:37",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::6e0b:5eff:fee6:eab5",
+      "mac": "6c:0b:5e:e6:ea:b5",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::41ff:b020:a0e6:c61e",
+      "mac": "64:00:6a:13:11:95",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::437d:6060:b731:72b6",
+      "mac": "c4:65:16:11:71:64",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    },
+    {
+      "ip": "fe80::e9b8:9078:2fb6:e49c",
+      "mac": "c4:65:16:11:75:f2",
+      "hostname": "",
+      "open_ports": [],
+      "os": "Unknown",
+      "device_type": "unknown",
+      "security_risks": []
+    }
+  ]
+}

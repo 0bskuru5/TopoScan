@@ -1,0 +1,9 @@
+flask
+flask-cors
+flask-socketio
+scapy
+psutil
+# Optional (enhanced features):
+python-nmap      # port scanning & OS detection (requires nmap binary)
+mac-vendor-lookup # MAC address vendor resolution
+netifaces        # interface enumeration (fallback: psutil)
